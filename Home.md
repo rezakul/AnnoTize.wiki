@@ -9,5 +9,7 @@ An early version of AnnoTize is presented in the following paper:
 AnnoTize works on the basis of the standardized framework presented in the following paper:  
 > Schaefer, J.F., Kohlhase, M. (2023). Towards an Annotation Standard for STEM Documents. In: Dubois, C., Kerber, M. (eds) Intelligent Computer Mathematics. CICM 2023. Lecture Notes in Computer Science(), vol 14101. Springer, Cham. https://doi.org/10.1007/978-3-031-42753-4_13
 
-The standalone server implementation contained in this GitHub repository initiates a Flask server that provieds the user with an interface to upload a source document as well as configuration files. The tool runs as a local service and can be reached under: 
+The standalone server implementation contained in this GitHub repository initiates a Flask server that provieds the user with an interface to upload a source document as well as configuration files. The tool runs as a local service and is available at: [http://127.0.0.1:5000/](http://127.0.0.1:5000/)
+
+The following wiki provides some basic examples to get you started, as well as an overview of the implementation details.
 
